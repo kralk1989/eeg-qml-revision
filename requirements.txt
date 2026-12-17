@@ -1,0 +1,13 @@
+# Tested on Python 3.13 with the versions in brackets; Python >= 3.10 works.
+numpy>=1.24          # [2.5.3]
+scipy>=1.10          # [1.18.1]
+scikit-learn>=1.3    # [1.9.1]
+pandas>=2.0          # [3.0.5]
+matplotlib>=3.7      # [3.11.2]
+torch>=2.1           # [2.15.0, CPU build is enough]
+mne>=1.6             # [1.13.2]
+pennylane>=0.35      # [0.45.1]  cross-check of the simulator and PennyLane timing
+mne-icalabel>=0.6    # [0.10.0]  ICA ablation only
+psutil>=5.9          # benchmark CPU / memory
+eeglabio>=0.0.2      # synthetic test data only
+python-picard>=0.7     # ICA ablation only
